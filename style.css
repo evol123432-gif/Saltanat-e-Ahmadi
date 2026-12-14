@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;700&family=Noto+Naskh+Arabic:wght@400;700&display=swap');
+:root{--paper:#f5edda;--ink:#302719;--gold:#b38a37;--green:#123d32;--line:#d8c79e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:19px 'Cormorant Garamond',serif;line-height:1.55}
+header,footer{background:var(--green);color:#f7e9c4;border-bottom:4px solid #d4b56a}
+.head{max-width:1200px;margin:auto;padding:16px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:#f7e9c4}.brand-mark{border:2px double #d4b56a;border-radius:50%;padding:8px 12px;font-size:25px}
+h1{font-size:26px;margin:0}small{font-family:'Noto Naskh Arabic';display:block}
+nav{display:flex;flex-wrap:wrap;gap:5px}nav a,.lang{color:#f7e9c4;padding:8px 10px;border:1px solid transparent;background:transparent;text-decoration:none;font:12px Arial}
+nav a:hover,.lang:hover{border-color:#d4b56a}.lang{border:1px solid #b38a37;cursor:pointer}
+main{max-width:1120px;margin:30px auto;padding:0 18px 45px}.hero{text-align:center;padding:65px 20px;color:#fff4d8;background:linear-gradient(#123d32dd,#123d32e8),url('assets/royal-horse.jpg') center/cover;border:7px double #d4b56a}
+.hero h2{font-size:clamp(40px,7vw,68px);color:#f5df9f;margin:8px}.hero p{font-family:'Noto Naskh Arabic';font-size:21px}
+.title{text-align:center;margin:30px 0}.title h2{font-size:42px;color:var(--green);margin:0}.orn{color:var(--gold);letter-spacing:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fffaf0;border:1px solid var(--line);padding:17px;box-shadow:0 10px 24px #38280f18}.card img{width:100%;height:210px;object-fit:cover;border:3px solid #e2d2aa}.card h3,.feature h3{font-size:28px;color:var(--green);margin:8px 0}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;background:#fffaf0;border:1px solid var(--line);padding:18px}.feature img{width:100%;max-height:390px;object-fit:cover;border:4px solid #e2d2aa}
+.callout{background:#eae0c7;border-left:4px solid var(--gold);padding:16px;margin:20px 0}
+table{width:100%;border-collapse:collapse;background:#fffaf0}th,td{border:1px solid var(--line);padding:12px;text-align:left}th{background:var(--green);color:#fff0c8}
+.seal{display:inline-grid;place-items:center;border:4px double var(--gold);border-radius:50%;width:110px;height:110px;color:var(--gold);font-size:40px}
+footer{text-align:center;padding:25px;border-top:4px solid #d4b56a;border-bottom:0}
+.urdu{font-family:'Noto Naskh Arabic','Amiri',serif;direction:rtl}[dir=rtl] .callout{border-left:0;border-right:4px solid var(--gold)}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}}
+@media(max-width:550px){.grid{grid-template-columns:1fr}nav a{font-size:11px;padding:6px}.title h2{font-size:34px}}
